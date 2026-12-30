@@ -22,4 +22,4 @@ React, TypeScript, Python, C++, Verilog, Docker, Git, Claude Code
 
 ## Contact
 
-Open to remote software internships: sedramohamed@aucegypt.edu
+Open to software internships: sedramohamed@aucegypt.edu
